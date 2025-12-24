@@ -1,0 +1,77 @@
+{
+  "heading": "G8_Descriptive Writing-II",
+  "topics": [
+    {
+      "heading": "Descriptive Writing-II",
+      "questions": [
+  {
+    "questionNo": 1,
+    "question": [
+      "Complete the sentence:<br> The chef warned the apprentice not to use the fine slicer, as the recipe specifically required a ______ to shred the vegetables into thick strands."
+    ],
+    "options": [
+      { "text": "Grater" },
+      { "text": "Coarse" },
+      { "text": "Flaxen" },
+      { "text": "Squally" }
+    ],
+    "answer": 0
+  },
+  {
+    "questionNo": 2,
+    "question": [
+      "What is the meaning of the word “coarse” as it is commonly used?"
+    ],
+    "options": [
+      { "text": "Smooth and polished" },
+      { "text": "Rough or harsh in texture or manner" },
+      { "text": "Pale yellow in colour" },
+      { "text": "Sudden and violent, like a storm" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 3,
+    "question": [
+      "Complete the sentence:<br> The sailor hesitated to leave the harbour, knowing the forecast predicted ______ weather with sudden bursts of strong wind and rain."
+    ],
+    "options": [
+      { "text": "Flaxen" },
+      { "text": "Coarse" },
+      { "text": "Squally" },
+      { "text": "Grater" }
+    ],
+    "answer": 2
+  },
+  {
+    "questionNo": 4,
+    "question": [
+      "The word “flaxen” most nearly means:"
+    ],
+    "options": [
+      { "text": "Extremely rough in texture" },
+      { "text": "Pale yellow or golden in colour, especially hair" },
+      { "text": "Loud and unpleasant in sound" },
+      { "text": "Filled with sadness and regret" }
+    ],
+    "answer": 1
+  },
+  {
+    "questionNo": 5,
+    "question": [
+      "What does the proverb “Sorrow is like a precious treasure, shown only to friends” suggest?"
+    ],
+    "options": [
+      { "text": "Sadness should be hidden from everyone at all times." },
+      { "text": "Only wealthy people experience sorrow deeply." },
+      { "text": "True sorrow is personal and shared only with trusted people." },
+      { "text": "Friends should avoid talking about emotional pain." }
+    ],
+    "answer": 2
+  }
+]
+
+
+    }
+  ]
+}
